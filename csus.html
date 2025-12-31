@@ -1,0 +1,450 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="logo.png" type="image/gif" sizes="16x16">
+    <title>Conical Spring Unbalanced Seal - GRAND INDUSTRIAL CO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #d10000;
+            --secondary-color: #23212b;
+            --light-color: #f8f9fa;
+            --white: #ffffff;
+            --font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--secondary-color);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* --- Header --- */
+        .header {
+            background: #fff;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin: 0;
+        }
+
+        .logo span {
+            color: #1d0093;
+            font-weight: 900;
+        }
+
+        .nav-links ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .contact-btn {
+            background: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-btn:hover {
+            background: #b00000;
+        }
+
+        /* --- Hero --- */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('hero-bg.jpg') no-repeat center center/cover;
+            padding: 80px 0;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .breadcrumb {
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        /* --- Product Layout --- */
+        .product-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            padding: 80px 0;
+            align-items: start;
+        }
+
+        .product-image-box img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-info h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+        }
+
+        .product-info p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .product-specs {
+            background: #fdfdfd;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+            margin-bottom: 30px;
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .specs-table th,
+        .specs-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .specs-table th {
+            color: var(--primary-color);
+            width: 40%;
+        }
+
+        .btn-quote {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-quote:hover {
+            background: #b00000;
+        }
+
+        /* --- Details Sections --- */
+        .details-section {
+            padding: 60px 0;
+            background: #f9f9f9;
+        }
+
+        .details-section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            padding: 10px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .feature-list li i {
+            color: var(--primary-color);
+        }
+
+        /* --- Footer --- */
+        .footer {
+            background: var(--secondary-color);
+            color: #fff;
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-col a {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: #fff;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .float-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            text-decoration: none;
+            z-index: 1000;
+        }
+
+        @media (max-width: 768px) {
+            .product-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <div class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="logo.png" alt="Grand Industrial Co Logo" style="height: 50px;">
+                <h1>GRAND<span>INDUSTRIAL CO</span></h1>
+            </div>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="gi.html">Home</a></li>
+                    <li><a href="gi.html#products">Products</a></li>
+                    <li><a href="gi.html#services">Services</a></li>
+                    <li><a href="gi.html#about">About Us</a></li>
+                    <li><a href="gi.html#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/919790495337?text=Hello%20%F0%9F%91%8B%0AI%20am%20interested%20in%20buying%20your%20product.%0APlease%20share%20the%20price%20and%20complete%20details.%0ALooking%20forward%20to%20your%20response."
+                class="contact-btn" target="_blank"><i class="fa-brands fa-whatsapp"></i> Contact Us</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1 data-aos="zoom-in">Conical Spring Unbalanced Seal</h1>
+        <div class="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+            Home / Products / Single Spring Seals / Conical Spring Unbalanced Seal
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="product-content">
+            <div class="product-image-box" data-aos="fade-right" data-aos-duration="1000">
+                <img src="csus.png" alt="Conical Spring Unbalanced Seal">
+            </div>
+
+            <div class="product-info" data-aos="fade-left" data-aos-duration="1000">
+                <h2>Product Description</h2>
+                <p>Designed for use with slurry-laden fluids and mildly contaminated substances, Conical Spring
+                    Unbalanced Seals are purpose-built to address these operational demands. Their specialized structure
+                    allows for direct installation on standard shafts without requiring extra balancing modifications.
+                </p>
+
+                <div class="product-specs">
+                    <h3>Operating Limits</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <th>Pressure</th>
+                            <td>Up to 30 bar</td>
+                        </tr>
+                        <tr>
+                            <th>Temperature</th>
+                            <td>-50Â°C to 180Â°C</td>
+                        </tr>
+                        <tr>
+                            <th>Speed</th>
+                            <td>Up to 1500 rpm</td>
+                        </tr>
+                        <tr>
+                            <th>Sizes</th>
+                            <td>10 mm to 150 mm</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <a href="https://wa.me/919790495337?text=Hello,%20I'm%20interested%20in%20the%20Conical%20Spring%20Unbalanced%20Seal.%20Please%20provide%20more%20details."
+                    class="btn-quote" target="_blank"><i class="fas fa-envelope"></i> GET A QUOTE</a>
+            </div>
+        </div>
+    </main>
+
+    <section class="details-section">
+        <div class="container" data-aos="fade-up">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                <div>
+                    <h3>Key Features</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Abrasive Media:</strong> Effectively applied in
+                            abrasive media conditions.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Compact Design:</strong> Minimal axial length
+                            for quick installation.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Bi-Directional:</strong> Operates regardless of
+                            shaft rotation direction.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Applications</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-arrow-circle-right"></i> High-pressure pumping systems</li>
+                        <li><i class="fas fa-arrow-circle-right"></i> Oil refining facilities</li>
+                        <li><i class="fas fa-arrow-circle-right"></i> Nuclear energy stations</li>
+                        <li><i class="fas fa-arrow-circle-right"></i> Petrochemical and fuel-based applications</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+                <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-info">
+                    <h4>GRAND INDUSTRIAL CO</h4>
+                    <p>Since 2015, GRAND INDUSTRIAL CO has delivered high-quality sealing solutions across India. With
+                        10+ years of experience and the trust of over 1300 clients.</p>
+                    <div style="font-size: 1.5rem; display: flex; gap: 15px; margin-top: 15px;">
+                        <a href="https://wa.me/919790495337" style="color: #25D366;"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                        <a href="mailto:grandindustrialco@gmail.com" style="color: #EA4335;"><i
+                                class="fa-regular fa-envelope"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <a href="ssp.html">Single Spring Seals</a>
+                    <a href="mss.html">Multi Spring Seals</a>
+                    <a href="csm.html">Cartridge Seals</a>
+                    <a href="ars.html">Agitator/Reactor Seals</a>
+                    <a href="bs.html">Bellow Seals</a>
+                    <a href="pumps.html">Industrial Pumps</a>
+                </div>
+                <div class="footer-col" id="contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fa-brands fa-whatsapp" style="color: #25D366; margin-right: 5px;"></i> +91 9790495337
+                    </p>
+                    <p><i class="fa-solid fa-phone" style="margin-right: 5px;"></i> +91 9150338002, 0413 4065742</p>
+                    <p><i class="fa-regular fa-envelope" style="color: #EA4335; margin-right: 5px;"></i>
+                        grandindustrialco@gmail.com</p>
+                    <p>&#128205; No. 190/2, Marie Oulgaret Road, Opposite Pump House, Mettupalayam, Puducherry - 605 009.
+                    </p>
+                    <p>GSTIN: 34EQTPR0248L1Z6</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Associated With</h4>
+                    <img src="make-in-india.png" alt="Make In India" style="height: 50px;">
+                    <img src="msme.png" alt="MSME" style="height: 50px; margin-left: 10px;">
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 GRAND INDUSTRIAL CO. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919790495337" class="float-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
+
+
+
+
